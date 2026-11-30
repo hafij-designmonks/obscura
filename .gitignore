@@ -1,0 +1,7 @@
+# Publish only the live site
+/*
+!/index.html
+!/assets/
+!/.gitignore
+.DS_Store
+!/.nojekyll
